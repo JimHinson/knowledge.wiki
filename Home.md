@@ -12,8 +12,6 @@ Which one?
 
 1. Select 'Console' in the bottom pane<br>
 
-<p>
 <a href="errorIcon"><img src="https://github.com/JimHinson/knowledge/blob/main/resources/console.png" align="left" height="125" width="250" ></a>
-</p>
-<br>
+
 1. Note the extension selected
