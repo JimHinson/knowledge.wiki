@@ -10,4 +10,4 @@ Which one?
 ![errorIcon](https://github.com/JimHinson/knowledge/blob/main/resources/errorIcon.png)
 1. Select 'Console' in the bottom pane
 ![consoleImage](https://github.com/JimHinson/knowledge/blob/main/resources/console.png)
-Note the extension selected
+1. Note the extension selected
